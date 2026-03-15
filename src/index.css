@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* EduSpace LMS – grundläggande global styling för dev-vy. */
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
